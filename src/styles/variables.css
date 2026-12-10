@@ -1,5 +1,5 @@
 :root {
-    /* Colors */
+    /* Colors old */
     --bg-default: #2e323d;
     --bg-screen: #bce5f7;
     --screen-shadow: #202e3c;
@@ -14,4 +14,13 @@
 
     --txt-white: #f2f2f8;
     --txt-darkblue: #0f4e84;
+
+    /* Colors */
+    --bg-grey: rgba(85, 86, 88, 1);
+    --bg-screen: rgba(38, 38, 38, 1);
+    --sh-black: rgba(32, 28, 29, 1);
+    --sh-grey: rgba(104, 104, 108, 1);
+    --txt-blue: rgba(2, 220, 217, 1);
+    --txt-blue-unselected: rgba(30, 78, 78, 1);
+    --txt-grey: rgba(181, 183, 182, 1);
 }

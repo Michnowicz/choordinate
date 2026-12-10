@@ -16,22 +16,24 @@ export default function Notes({notes, selectedNote, setSelectedNote}: Props) {
 
     return(
         <section className="selector">
-            <div className="selectorTitle">
-                NOTES
-            </div>
-            <div className="notes">
-                { notes ?
-                    notes.map((n,i)=>(
-                        <button 
-                        className={`noteButton ${selectedNote?.index === i ? "selected" : ""}`}
-                        key={i} 
-                        onClick={()=>setSelectedNote({name : n, index : i})}>
-                            {n}
-                        </button>
-                    ))
-                    :
-                    ""
-                }
+            <div className="screen">
+                <div className="selectorTitle">
+                    NOTES
+                </div>
+                <div className="notes">
+                    { notes ?
+                        notes.map((n,i)=>(
+                            <button 
+                            className={`noteButton ${selectedNote?.index === i ? "selected" : ""}`}
+                            key={i} 
+                            onClick={()=>setSelectedNote({name : n, index : i})}>
+                                {n}
+                            </button>
+                        ))
+                        :
+                        ""
+                    }
+                </div>
             </div>
         </section>
     )

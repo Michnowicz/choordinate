@@ -26,11 +26,7 @@ function App() {
 
   return (
     <main>
-      <Notes 
-        notes = {notes}
-        selectedNote = {selectedNote}
-        setSelectedNote = {setSelectedNote}
-      />
+      {/* 
       <Chords
         selectedChord = {selectedChord}
         setSelectedChord = {setSelectedChord}
@@ -41,7 +37,23 @@ function App() {
         selectedChord = {selectedChord}
         selectedNotes = {selectedNotes}
         setSelectedNotes = {setSelectedNotes}
-      />
+      /> */}
+      <div id="Title">Choordinate</div>
+      <section id="Parts">
+        <section id="Top">
+          <Notes 
+            notes = {notes}
+            selectedNote = {selectedNote}
+            setSelectedNote = {setSelectedNote}
+          />
+          <div className="Screen"></div>
+          <div className="empty"></div>
+        </section>
+        <Chords
+          selectedChord = {selectedChord}
+          setSelectedChord = {setSelectedChord}
+        />
+      </section>
     </main>
   );
 }
