@@ -47,7 +47,7 @@ export default function Screen({notes, selectedNote, selectedChord, selectedNote
                         </div>
                     </div>
                 :
-                ""
+                <div className="screen"></div>
                 }
             </section>
         </div>

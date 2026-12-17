@@ -28,12 +28,16 @@ main {
 #Title {
     height: 36px;
 }
+#Title p {
+    font-size: 36px;
+    margin: 0;
+}
 #Parts {
     height: 100%;
     width: 100%;
     box-sizing: border-box;
     display: grid;
-    grid-template-rows: 33% 33% 33%;
+    grid-template-rows: repeat(3, minmax(0, 1fr));
     gap: 24px;
 }
 #Top {
@@ -41,7 +45,7 @@ main {
     width: 100%;
     box-sizing: border-box;
     display: grid;
-    grid-template-columns: 33% 33% 33%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 24px;
 }
 

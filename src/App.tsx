@@ -3,6 +3,7 @@ import "./styles/globals.css";
 import Notes from "./components/Notes";
 import Chords from "./components/Chords";
 import Screen from "./components/Screen";
+import Display from "./components/bottom";
 
 export type Note = {
   name : string;
@@ -30,7 +31,7 @@ function App() {
 
   return (
     <main>
-      <div id="Title">Choordinate</div>
+      <div id="Title"><p>Choordinate</p></div>
       <section id="Parts">
         <section id="Top">
           <Notes 
@@ -51,7 +52,10 @@ function App() {
           selectedChord = {selectedChord}
           setSelectedChord = {setSelectedChord}
         />
-        
+        <Display
+          notes = {notes}
+          selectedNotes = {selectedNotes}
+        />
       </section>
     </main>
   );
