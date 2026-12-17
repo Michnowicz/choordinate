@@ -1,5 +1,16 @@
 
+.middleContainer {
+    display: flex;
+    align-items: center;
+}
+
+.middle {
+    height: 50%;
+}
+
 .screenNotes {
     display: flex;
     gap: 4rem;
+    color: var(--txt-blue);
+    font-size: 24px;
 }

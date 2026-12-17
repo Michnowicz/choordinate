@@ -9,34 +9,14 @@ html, body {
     font-family: Verdana, sans-serif;
 }
 
-/* main {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-}
-
-.selector {
-    box-sizing: border-box;
-    position: relative;
-    padding: 1rem;
-    border: 1px solid var(--border-white);
-    border-radius: 0.5rem;
-}
-.selectorTitle {
-    position: absolute;
-    top: -0.8rem;
-    background-color: var(--bg-default);
-    padding: 0.2rem 0.5rem 0.2rem 0.5rem;
-} */
-
 main {
-    height: 832px;
-    width: 1280px;
-    display: flex;
+    height: 100vh;
+    width: 100vw;
     box-sizing: border-box;
     border-radius: 16px;
     background-color: var(--bg-grey);
-    box-shadow: inset -6px 2px 2px 0px rgba(0, 0, 0, 0.25),
+    box-shadow: 
+        inset -6px 2px 2px 0px rgba(0, 0, 0, 0.25),
         inset 6px 0px 2px 0px rgba(111, 112, 115, 1),
         inset 1px -6px 2px 0px rgba(62, 62, 64, 1);
     display: flex;
@@ -89,5 +69,5 @@ main {
 }
 .selectorTitle {
     color: var(--txt-blue);
-    font-size: 16px;
+    font-size: 24px;
 }

@@ -29,23 +29,27 @@ export default function Screen({notes, selectedNote, selectedChord, selectedNote
     },[selectedChord, selectedNote])
 
     return(
-        <section className="selector">
-            { selectedChord && selectedNote !== null ?
-                <div className="screen">
-                    <p>{selectedNote.name} {selectedChord.fullname}</p>
-                    <div className="screenNotes">
-                        {  selectedNotes ?
-                            selectedNotes.map((n, i)=>(
-                                <p key={i}>{n}</p>
-                            ))
-                        :
-                        ""
-                        }
+        <div className="middleContainer">
+            <section className="selector middle">
+                { selectedChord && selectedNote !== null ?
+                    <div className="screen">
+                        <div className="selectorTitle">
+                            {selectedNote.name} {selectedChord.fullname}
+                        </div>
+                        <div className="screenNotes">
+                            {  selectedNotes ?
+                                selectedNotes.map((n, i)=>(
+                                    <p key={i}>{n}</p>
+                                ))
+                            :
+                            ""
+                            }
+                        </div>
                     </div>
-                </div>
-            :
-            ""
-            }
-        </section>
+                :
+                ""
+                }
+            </section>
+        </div>
     )
 }

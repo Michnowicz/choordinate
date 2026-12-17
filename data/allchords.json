@@ -2,13 +2,13 @@
   {
     "fullname": "major",
     "symbol": "maj",
-    "type": "major",
+    "chord_type": "major",
     "annotation": [
       1,
       5,
       8
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       8
@@ -18,7 +18,7 @@
       4,
       7
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       7
@@ -27,12 +27,12 @@
   {
     "fullname": "fifth",
     "symbol": "5",
-    "type": "major",
+    "chord_type": "major",
     "annotation": [
       1,
       8
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       8
     ],
@@ -40,7 +40,7 @@
       0,
       7
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       7
     ]
@@ -48,13 +48,13 @@
   {
     "fullname": "suspended fourth",
     "symbol": "sus4",
-    "type": "major",
+    "chord_type": "major",
     "annotation": [
       1,
       6,
       8
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       6,
       8
@@ -64,7 +64,7 @@
       5,
       7
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       5,
       7
@@ -73,13 +73,13 @@
   {
     "fullname": "suspended second",
     "symbol": "sus2",
-    "type": "major",
+    "chord_type": "major",
     "annotation": [
       1,
       3,
       8
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       3,
       8
@@ -89,7 +89,7 @@
       2,
       7
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       2,
       7
@@ -98,14 +98,14 @@
   {
     "fullname": "added ninth",
     "symbol": "(add9)",
-    "type": "major",
+    "chord_type": "major",
     "annotation": [
       1,
       5,
       8,
       15
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       8,
@@ -117,7 +117,7 @@
       7,
       14
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       7,
@@ -127,14 +127,14 @@
   {
     "fullname": "sixth",
     "symbol": "6",
-    "type": "major",
+    "chord_type": "major",
     "annotation": [
       1,
       5,
       8,
       10
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       8,
@@ -146,7 +146,7 @@
       7,
       9
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       7,
@@ -156,7 +156,7 @@
   {
     "fullname": "sixth, added ninth",
     "symbol": "6/9",
-    "type": "major",
+    "chord_type": "major",
     "annotation": [
       1,
       5,
@@ -164,7 +164,7 @@
       10,
       15
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       8,
@@ -178,7 +178,7 @@
       9,
       14
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       7,
@@ -189,14 +189,14 @@
   {
     "fullname": "major seven",
     "symbol": "maj7",
-    "type": "major",
+    "chord_type": "major",
     "annotation": [
       1,
       5,
       8,
       12
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       8,
@@ -208,7 +208,7 @@
       7,
       11
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       7,
@@ -218,7 +218,7 @@
   {
     "fullname": "major ninth",
     "symbol": "maj9",
-    "type": "major",
+    "chord_type": "major",
     "annotation": [
       1,
       5,
@@ -226,7 +226,7 @@
       12,
       15
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       8,
@@ -240,7 +240,7 @@
       11,
       14
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       7,
@@ -251,7 +251,7 @@
   {
     "fullname": "major seven, sharp eleventh",
     "symbol": "maj7#11",
-    "type": "major",
+    "chord_type": "major",
     "annotation": [
       1,
       5,
@@ -259,7 +259,7 @@
       12,
       15
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       8,
@@ -273,7 +273,7 @@
       11,
       14
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       7,
@@ -284,7 +284,7 @@
   {
     "fullname": "major thirteenth",
     "symbol": "maj13",
-    "type": "major",
+    "chord_type": "major",
     "annotation": [
       1,
       5,
@@ -293,7 +293,7 @@
       15,
       22
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       8,
@@ -309,7 +309,7 @@
       14,
       21
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       7,
@@ -321,13 +321,13 @@
   {
     "fullname": "minor",
     "symbol": "m",
-    "type": "minor",
+    "chord_type": "minor",
     "annotation": [
       1,
       4,
       8
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       8
@@ -337,7 +337,7 @@
       3,
       7
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       7
@@ -346,14 +346,14 @@
   {
     "fullname": "minor, added ninth",
     "symbol": "m(add9)",
-    "type": "minor",
+    "chord_type": "minor",
     "annotation": [
       1,
       4,
       8,
       15
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       8,
@@ -365,7 +365,7 @@
       7,
       14
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       7,
@@ -375,14 +375,14 @@
   {
     "fullname": "minor sixth",
     "symbol": "m6",
-    "type": "minor",
+    "chord_type": "minor",
     "annotation": [
       1,
       4,
       8,
       10
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       8,
@@ -394,7 +394,7 @@
       7,
       9
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       7,
@@ -404,14 +404,14 @@
   {
     "fullname": "minor, flat sixth",
     "symbol": "mb6",
-    "type": "minor",
+    "chord_type": "minor",
     "annotation": [
       1,
       4,
       8,
       9
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       8,
@@ -423,7 +423,7 @@
       7,
       8
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       7,
@@ -433,7 +433,7 @@
   {
     "fullname": "minor sixth, added ninth",
     "symbol": "m6/9",
-    "type": "minor",
+    "chord_type": "minor",
     "annotation": [
       1,
       4,
@@ -441,7 +441,7 @@
       10,
       15
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       8,
@@ -455,7 +455,7 @@
       9,
       14
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       7,
@@ -466,14 +466,14 @@
   {
     "fullname": "minor seventh",
     "symbol": "m7",
-    "type": "minor",
+    "chord_type": "minor",
     "annotation": [
       1,
       4,
       8,
       11
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       8,
@@ -485,7 +485,7 @@
       7,
       10
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       7,
@@ -495,14 +495,14 @@
   {
     "fullname": "minor seventh, flat fifth",
     "symbol": "m7b5",
-    "type": "minor",
+    "chord_type": "minor",
     "annotation": [
       1,
       4,
       7,
       11
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       7,
@@ -514,7 +514,7 @@
       6,
       10
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       6,
@@ -524,7 +524,7 @@
   {
     "fullname": "minor ninth",
     "symbol": "m9",
-    "type": "minor",
+    "chord_type": "minor",
     "annotation": [
       1,
       4,
@@ -532,7 +532,7 @@
       11,
       15
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       8,
@@ -546,7 +546,7 @@
       10,
       14
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       7,
@@ -557,7 +557,7 @@
   {
     "fullname": "minor eleventh",
     "symbol": "m11",
-    "type": "minor",
+    "chord_type": "minor",
     "annotation": [
       1,
       4,
@@ -566,7 +566,7 @@
       15,
       18
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       8,
@@ -582,7 +582,7 @@
       14,
       17
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       7,
@@ -594,7 +594,7 @@
   {
     "fullname": "minor thirteenth",
     "symbol": "m13",
-    "type": "minor",
+    "chord_type": "minor",
     "annotation": [
       1,
       4,
@@ -604,7 +604,7 @@
       18,
       22
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       8,
@@ -622,7 +622,7 @@
       17,
       21
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       7,
@@ -635,14 +635,14 @@
   {
     "fullname": "dominant seventh",
     "symbol": "7",
-    "type": "dominant",
+    "chord_type": "dominant",
     "annotation": [
       1,
       5,
       8,
       11
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       8,
@@ -654,7 +654,7 @@
       7,
       10
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       7,
@@ -664,14 +664,14 @@
   {
     "fullname": "seventh, suspended fourth",
     "symbol": "7sus4",
-    "type": "dominant",
+    "chord_type": "dominant",
     "annotation": [
       1,
       6,
       8,
       11
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       6,
       8,
@@ -683,7 +683,7 @@
       7,
       10
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       5,
       7,
@@ -693,14 +693,14 @@
   {
     "fullname": "ninth",
     "symbol": "9",
-    "type": "dominant",
+    "chord_type": "dominant",
     "annotation": [
       1,
       5,
       8,
       15
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       8,
@@ -712,7 +712,7 @@
       7,
       14
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       7,
@@ -722,14 +722,14 @@
   {
     "fullname": "ninth, suspended fourth",
     "symbol": "9sus4",
-    "type": "dominant",
+    "chord_type": "dominant",
     "annotation": [
       1,
       6,
       8,
       15
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       6,
       8,
@@ -741,7 +741,7 @@
       7,
       14
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       5,
       7,
@@ -751,7 +751,7 @@
   {
     "fullname": "eleventh",
     "symbol": "11",
-    "type": "dominant",
+    "chord_type": "dominant",
     "annotation": [
       1,
       8,
@@ -759,7 +759,7 @@
       15,
       18
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       8,
       11,
@@ -773,7 +773,7 @@
       14,
       17
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       7,
       10,
@@ -784,7 +784,7 @@
   {
     "fullname": "thirteenth",
     "symbol": "13",
-    "type": "dominant",
+    "chord_type": "dominant",
     "annotation": [
       1,
       5,
@@ -793,7 +793,7 @@
       15,
       22
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       8,
@@ -809,7 +809,7 @@
       14,
       21
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       7,
@@ -821,7 +821,7 @@
   {
     "fullname": "thirteenth, suspended fourth",
     "symbol": "13sus4",
-    "type": "dominant",
+    "chord_type": "dominant",
     "annotation": [
       1,
       6,
@@ -830,7 +830,7 @@
       15,
       22
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       6,
       8,
@@ -846,7 +846,7 @@
       14,
       21
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       5,
       7,
@@ -858,13 +858,13 @@
   {
     "fullname": "augmented",
     "symbol": "+",
-    "type": "augmented",
+    "chord_type": "augmented",
     "annotation": [
       1,
       5,
       9
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       9
@@ -874,7 +874,7 @@
       4,
       8
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       8
@@ -883,14 +883,14 @@
   {
     "fullname": "augmented seventh",
     "symbol": "+7",
-    "type": "augmented",
+    "chord_type": "augmented",
     "annotation": [
       1,
       5,
       9,
       11
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       9,
@@ -902,7 +902,7 @@
       8,
       10
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       8,
@@ -912,7 +912,7 @@
   {
     "fullname": "augmented ninth",
     "symbol": "+9",
-    "type": "augmented",
+    "chord_type": "augmented",
     "annotation": [
       1,
       5,
@@ -920,7 +920,7 @@
       11,
       15
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       5,
       9,
@@ -933,7 +933,7 @@
       10,
       14
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       4,
       8,
@@ -943,13 +943,13 @@
   {
     "fullname": "diminished",
     "symbol": "dim",
-    "type": "diminished",
+    "chord_type": "diminished",
     "annotation": [
       1,
       4,
       7
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       7
@@ -959,7 +959,7 @@
       3,
       6
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       6
@@ -968,14 +968,14 @@
   {
     "fullname": "diminished seventh",
     "symbol": "dim7",
-    "type": "diminished",
+    "chord_type": "diminished",
     "annotation": [
       1,
       4,
       7,
       10
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       7,
@@ -987,7 +987,7 @@
       6,
       9
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       6,
@@ -997,7 +997,7 @@
   {
     "fullname": "diminished ninth",
     "symbol": "dim9",
-    "type": "diminished",
+    "chord_type": "diminished",
     "annotation": [
       1,
       4,
@@ -1005,7 +1005,7 @@
       10,
       15
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       7,
@@ -1019,7 +1019,7 @@
       9,
       14
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       6,
@@ -1030,13 +1030,13 @@
   {
     "fullname": "half-diminished",
     "symbol": "°",
-    "type": "half-diminished",
+    "chord_type": "half-diminished",
     "annotation": [
       1,
       4,
       7
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       7
@@ -1046,7 +1046,7 @@
       3,
       6
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       6
@@ -1055,14 +1055,14 @@
   {
     "fullname": "half-diminished seventh",
     "symbol": "°7",
-    "type": "half-diminished",
+    "chord_type": "half-diminished",
     "annotation": [
       1,
       4,
       7,
       11
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       7,
@@ -1074,7 +1074,7 @@
       6,
       10
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       6,
@@ -1084,7 +1084,7 @@
   {
     "fullname": "half-diminished ninth",
     "symbol": "°9",
-    "type": "half-diminished",
+    "chord_type": "half-diminished",
     "annotation": [
       1,
       4,
@@ -1092,7 +1092,7 @@
       11,
       15
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       7,
@@ -1106,7 +1106,7 @@
       10,
       14
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       6,
@@ -1117,7 +1117,7 @@
   {
     "fullname": "half-diminished, flat ninth",
     "symbol": "°b9",
-    "type": "half-diminished",
+    "chord_type": "half-diminished",
     "annotation": [
       1,
       4,
@@ -1125,7 +1125,7 @@
       11,
       14
     ],
-    "smallAnnotation": [
+    "small_annotation": [
       1,
       4,
       7,
@@ -1139,7 +1139,7 @@
       10,
       13
     ],
-    "smallIndex": [
+    "small_index": [
       0,
       3,
       6,

@@ -12,15 +12,19 @@ struct Chord {
     index: Vec<i32>,
     small_index: Vec<i32>,
 }
+#[derive(Deserialize, serde::Serialize)]
+struct Allchords {
+    chord_type: String,
+    chords: Vec<Chord>,
+}
 
 #[tauri::command]
-fn get_chords() -> Result<Vec<Chord>, String> {
+fn get_chords() -> Result<Vec<Allchords>, String> {
 
     let json = include_str!("../assets/allchords.json");
 
     let chords = serde_json::from_str(json)
         .map_err(|e| e.to_string())?;
-
     Ok(chords)
 }
 

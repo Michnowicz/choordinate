@@ -17,6 +17,10 @@ export type Chord = {
     index : number[],
     small_index : number[],
 }
+export type Allchords = {
+  chord_type: string,
+  chords: Chord[],
+}
 
 function App() {
   const notes : string[] = (["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"]);
@@ -26,18 +30,6 @@ function App() {
 
   return (
     <main>
-      {/* 
-      <Chords
-        selectedChord = {selectedChord}
-        setSelectedChord = {setSelectedChord}
-      />
-      <Screen
-        notes = {notes}
-        selectedNote = {selectedNote}
-        selectedChord = {selectedChord}
-        selectedNotes = {selectedNotes}
-        setSelectedNotes = {setSelectedNotes}
-      /> */}
       <div id="Title">Choordinate</div>
       <section id="Parts">
         <section id="Top">
@@ -46,13 +38,20 @@ function App() {
             selectedNote = {selectedNote}
             setSelectedNote = {setSelectedNote}
           />
-          <div className="Screen"></div>
+          <Screen
+            notes = {notes}
+            selectedNote = {selectedNote}
+            selectedChord = {selectedChord}
+            selectedNotes = {selectedNotes}
+            setSelectedNotes = {setSelectedNotes}
+          />
           <div className="empty"></div>
         </section>
         <Chords
           selectedChord = {selectedChord}
           setSelectedChord = {setSelectedChord}
         />
+        
       </section>
     </main>
   );
